@@ -1,4 +1,4 @@
-AC_INIT([dmimgio], [4.13.5], [glotfeltyk@si.edu])
+AC_INIT([dmimgio], [4.18.0], [glotfeltyk@si.edu])
 AM_INIT_AUTOMAKE([foreign -Wall])
 AM_MAINTAINER_MODE([disable])
 AC_PROG_CC
@@ -29,4 +29,4 @@ AC_CONFIG_FILES([
 
 
 AC_OUTPUT
-  
+
